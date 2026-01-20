@@ -1,0 +1,109 @@
+{
+  "template": "app",
+  "imports": {
+    "Volo.Abp.LeptonXLiteTheme": {
+      "version": "5.0.2",
+      "isInstalled": true,
+      "creationTime": "01/19/2026 18:24:51 +00:00"
+    },
+    "Volo.Abp.Account": {
+      "version": "10.0.2",
+      "isInstalled": true,
+      "creationTime": "01/19/2026 18:24:51 +00:00"
+    },
+    "Volo.Abp.OpenIddict": {
+      "version": "10.0.2",
+      "isInstalled": true,
+      "creationTime": "01/19/2026 18:24:51 +00:00"
+    },
+    "Volo.Abp.Identity": {
+      "version": "10.0.2",
+      "isInstalled": true,
+      "creationTime": "01/19/2026 18:24:51 +00:00"
+    },
+    "Volo.Abp.TenantManagement": {
+      "version": "10.0.2",
+      "isInstalled": true,
+      "creationTime": "01/19/2026 18:24:51 +00:00"
+    },
+    "Volo.Abp.SettingManagement": {
+      "version": "10.0.2",
+      "isInstalled": true,
+      "creationTime": "01/19/2026 18:24:51 +00:00"
+    },
+    "Volo.Abp.PermissionManagement": {
+      "version": "10.0.2",
+      "isInstalled": true,
+      "creationTime": "01/19/2026 18:24:51 +00:00"
+    },
+    "Volo.Abp.FeatureManagement": {
+      "version": "10.0.2",
+      "isInstalled": true,
+      "creationTime": "01/19/2026 18:24:51 +00:00"
+    }
+  },
+  "folders": {
+    "items": {
+      "src": {},
+      "test": {}
+    }
+  },
+  "packages": {
+    "InnovCrm.Application": {
+      "path": "src/InnovCrm.Application/InnovCrm.Application.abppkg",
+      "folder": "src"
+    },
+    "InnovCrm.Application.Tests": {
+      "path": "test/InnovCrm.Application.Tests/InnovCrm.Application.Tests.abppkg",
+      "folder": "test"
+    },
+    "InnovCrm.Domain.Shared": {
+      "path": "src/InnovCrm.Domain.Shared/InnovCrm.Domain.Shared.abppkg",
+      "folder": "src"
+    },
+    "InnovCrm.Application.Contracts": {
+      "path": "src/InnovCrm.Application.Contracts/InnovCrm.Application.Contracts.abppkg",
+      "folder": "src"
+    },
+    "InnovCrm.HttpApi": {
+      "path": "src/InnovCrm.HttpApi/InnovCrm.HttpApi.abppkg",
+      "folder": "src"
+    },
+    "InnovCrm.HttpApi.Client": {
+      "path": "src/InnovCrm.HttpApi.Client/InnovCrm.HttpApi.Client.abppkg",
+      "folder": "src"
+    },
+    "InnovCrm.EntityFrameworkCore.Tests": {
+      "path": "test/InnovCrm.EntityFrameworkCore.Tests/InnovCrm.EntityFrameworkCore.Tests.abppkg",
+      "folder": "test"
+    },
+    "InnovCrm.EntityFrameworkCore": {
+      "path": "src/InnovCrm.EntityFrameworkCore/InnovCrm.EntityFrameworkCore.abppkg",
+      "folder": "src"
+    },
+    "InnovCrm.TestBase": {
+      "path": "test/InnovCrm.TestBase/InnovCrm.TestBase.abppkg",
+      "folder": "test"
+    },
+    "InnovCrm.Domain.Tests": {
+      "path": "test/InnovCrm.Domain.Tests/InnovCrm.Domain.Tests.abppkg",
+      "folder": "test"
+    },
+    "InnovCrm.HttpApi.Client.ConsoleTestApp": {
+      "path": "test/InnovCrm.HttpApi.Client.ConsoleTestApp/InnovCrm.HttpApi.Client.ConsoleTestApp.abppkg",
+      "folder": "test"
+    },
+    "InnovCrm.DbMigrator": {
+      "path": "src/InnovCrm.DbMigrator/InnovCrm.DbMigrator.abppkg",
+      "folder": "src"
+    },
+    "InnovCrm.HttpApi.Host": {
+      "path": "src/InnovCrm.HttpApi.Host/InnovCrm.HttpApi.Host.abppkg",
+      "folder": "src"
+    },
+    "InnovCrm.Domain": {
+      "path": "src/InnovCrm.Domain/InnovCrm.Domain.abppkg",
+      "folder": "src"
+    }
+  }
+}

@@ -1,0 +1,23 @@
+<Solution>
+    <Configurations>
+        <Platform Name="Any CPU" />
+    </Configurations>
+    <Folder Name="/src/">
+        <Project Path="src/InnovCrm.Domain/InnovCrm.Domain.csproj" />
+        <Project Path="src/InnovCrm.Application/InnovCrm.Application.csproj" />
+        <Project Path="src/InnovCrm.EntityFrameworkCore/InnovCrm.EntityFrameworkCore.csproj" />
+        <Project Path="src/InnovCrm.Domain.Shared/InnovCrm.Domain.Shared.csproj" />
+        <Project Path="src/InnovCrm.Application.Contracts/InnovCrm.Application.Contracts.csproj" />
+        <Project Path="src/InnovCrm.HttpApi/InnovCrm.HttpApi.csproj" />
+        <Project Path="src/InnovCrm.HttpApi.Client/InnovCrm.HttpApi.Client.csproj" />
+        <Project Path="src/InnovCrm.DbMigrator/InnovCrm.DbMigrator.csproj" />
+        <Project Path="src/InnovCrm.HttpApi.Host/InnovCrm.HttpApi.Host.csproj" />
+    </Folder>
+    <Folder Name="/test/">
+        <Project Path="test/InnovCrm.Application.Tests/InnovCrm.Application.Tests.csproj" />
+        <Project Path="test/InnovCrm.EntityFrameworkCore.Tests/InnovCrm.EntityFrameworkCore.Tests.csproj" />
+        <Project Path="test/InnovCrm.TestBase/InnovCrm.TestBase.csproj" />
+        <Project Path="test/InnovCrm.Domain.Tests/InnovCrm.Domain.Tests.csproj" />
+        <Project Path="test/InnovCrm.HttpApi.Client.ConsoleTestApp/InnovCrm.HttpApi.Client.ConsoleTestApp.csproj" />
+    </Folder>
+</Solution>
